@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+  <title>Nostra</title>
+</head>
+
+<body class="font-serif">
+     <!-- Header notification -->
+  <section class="notify p-2 text-gray-200  flex justify-center gap-10 " style="background-color: #1D232c;">
+    <h1 class=" text-xs md:text-2xl">Sign Up and <span class="font-bold">GET 20% OFF</span> for your first Order </h1>
+    <h2 class=" close text-xs font-bold  md:text-xl cursor-pointer">X</h2>
+  </section>
+  <!-- Responsive Navbar -->
+   <nav class="flex justify-between items-center p-4 shadow-xl sticky top-0 z-10 bg-white">
+    <h2 class=" font-bold text-2xl" style="color: #1D232c;">Nostra</h2>
+
+    
+    
+    <div class="flex gap-10  font-serif hidden md:flex " >
+     <a href="index.html"><p class="hover:underline">Home</p></a>
+     <a href="collection.html"> <p class="hover:underline">Product</p></a>
+     <a href="#most-wanted"> <p class="hover:underline">Most Wanted</p></a>
+     <a href="#about">  <p class="hover:underline">About</p></a>
+     <a href="#contact">  <p class="hover:underline">Contact</p></a>
+    </div>
+    <div class="toggle md:hidden">  <i class="fa-solid fa-bars text-xl "></i></div>
+   
+   </nav>
+   <!-- side navbar -->
+    <section  id ="side-Nav" class="flex  flex-col gap-10 z-10 transition-all duration-1000 font-serif text-white top-0 fixed p-4  md:flex " style="background-color: #1D232c; width: 50%; right: -50%;">
+      <h2 class="closeNav text-xs text-right md:text-xl">X</h2>
+      <a href="index.html"><p class="hover:underline">Home</p></a>
+     <a href="collection.html"> <p class="hover:underline">Product</p></a>
+     <a href="#most-wanted"> <p class="hover:underline">Most Wanted</p></a>
+     <a href="#about">  <p class="hover:underline">About</p></a>
+     <a href="#contact">  <p class="hover:underline">Contact</p></a>
+    </section>
+
+    <!-- collection page -->
+     <!-- side occasions -->
+      <section  class="m-4 grid grid-cols-2">
+
+        <div class="flex gap-4 text-xs md:text-lg  justify-center" >
+        <div>
+       <h2 class="font-bold text-xs md:text-xl mt-2 mb-2">Occasion</h2>
+<p><input type="checkbox" class="filter-checkbox" value="party">Party</p>
+<p><input type="checkbox" class="filter-checkbox" value="beach">Beach</p>
+<p><input type="checkbox" class="filter-checkbox" value="summer">Summer</p>
+ 
+<h2 class="font-bold text-xs md:text-xl mt-2 mb-2">Colors</h2>
+<p><input type="checkbox" class="filter-checkbox" value="blue">Blue</p>
+<p><input type="checkbox" class="filter-checkbox" value="green">Green</p>
+<p><input type="checkbox" class="filter-checkbox" value="red">Red</p>
+<p><input type="checkbox" class="filter-checkbox" value="white">White</p>
+ 
+<h2 class="font-bold text-xs md:text-xl mt-2 mb-2">Sort By Price</h2>
+<p><input type="checkbox" class="filter-checkbox" value="high-to-low">High to Low</p>
+<p><input type="checkbox" class="filter-checkbox" value="low-to-high">Low to High</p>
+       </div>
+       <div class="bg-black w-1 h-96 md:h-1/2  " >
+      </div> 
+       </div>
+
+       <!-- collection photos section -->
+        <div>
+        <p class="border border-black p-1  rounded-xl  gap-2 items-center flex mb-2 md:p-2 " style="width: 100%;"> <i class="fa-solid fa-magnifying-glass text-gray-500"></i> <input id="search" class="outline-none w-full" placeholder="Search Product..."></p>
+    
+        <div  id="container"  class="grid grid-cols-3 mb-2 gap-y-10 gap-x-3 ">
+          <div class="photo  product-card beach summer blue text-xs shadow-xl">
+            <img src="https://derina345.github.io/nostra/img/f1.jpg" style="height:100%; width: 100%;">
+           <h2>Floral Summer Shirt</h2></div>
+          <div class="photo product-card party green high-to-low text-xs"><img src="https://derina345.github.io/nostra/img/f2.jpg" style="height:100%; width: 100%;"><h2>Summer Green</h2></div>
+          <div class="photo product-card party floral text-xs"><img src="https://derina345.github.io/nostra/img/f3.jpg" style="height:100%; width: 100%;"> <h2>Party Floral Shirt</h2></div>
+          <div class="photo product-card party green text-xs"><img src="https://derina345.github.io/nostra/img/f4.jpg" style="height:100%; width: 100%;"><h2>Floral Summer Shirt</h2></div>
+          <div class="photo  product-card beach blue low-to-high text-xs"><img src="https://derina345.github.io/nostra/img/f5.jpg" style="height:100%; width: 100%;"><h2>Beach Shirt </h2></div>
+          <div class="photo product-card party red  text-xs"><img src="https://derina345.github.io/nostra/img/f6.jpg" style="height:100%; width: 100%;"><h2>Shirt Party Red</h2></div>
+          <div class="photo product-card party floral white text-xs">
+            <img src="https://derina345.github.io/nostra/img/f3.jpg" style="height:90%; width: 90%;"> 
+            <h2>Party Floral Shirt</h2></div>
+          
+          
+        </div>
+        </div>
+      </section>
+
+<!-- Contact Section -->
+   <main class="min-h-screen grid md:grid-cols-[340px_1fr]">
+    <!-- Left brand rail -->
+    
+
+    <!-- Right content -->
+    <section class="flex items-center">
+      <div class="w-full max-w-2xl p-8 md:p-16 mx-auto">
+        <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">
+          Join Our News Letter
+        </h2>
+        <p class="mt-4 text-lg text-gray-600">
+          Sign up for our email newsletter to get exclusive discounts, updates, and more.
+        </p>
+
+        <form class="mt-8" onsubmit="event.preventDefault(); alert('Subscribed! (demo)')">
+          <label for="email" class="sr-only">Email address</label>
+          <div class="flex gap-3">
+            <input
+              id="email"
+              type="email"
+              required
+              
+              class="w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-base shadow-sm outline-none focus:ring-2 focus:ring-gray-900"
+            />
+            <button
+              type="submit"
+              class="shrink-0 rounded-xl bg-gray-900 px-6 py-3 text-white font-medium shadow hover:bg-black focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-900"
+            >
+              Subscribe →
+            </button>
+          </div>
+          <p class="mt-3 text-sm text-gray-500">
+            We respect your privacy. Unsubscribe anytime.
+          </p>
+        </form>
+      </div>
+     
+    </section>
+
+     <aside class="relative bg-zinc-900 text-zinc-100 overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-b from-zinc-800/40 to-black/40"></div>
+
+      <div class="relative h-full flex text-white flex-col items-center justify-between p-6 " style="background-color: #1D232c;">
+        <!-- Brand -->
+        <div class="w-full">
+          <h1 class="text-4xl font-extrabold tracking-tight">Nostra</h1>
+          <p class="mt-2 text-sm text-zinc-300">
+            The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those
+            interested.
+          </p>
+        </div>
+
+        <!-- Vertical footer (year + socials) -->
+        <div class="flex gap-6 md:block md:space-y-6">
+          <p class="text-zinc-400 text-sm md:[writing-mode:vertical-rl] md:rotate-180">
+            © 2023 Nostra.com
+          </p>
+
+          <!-- Socials -->
+          <div class="flex gap-4 md:[writing-mode:vertical-rl] md:rotate-180 md:gap-6">
+            <!-- Instagram -->
+            <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-zinc-800 hover:bg-zinc-700 transition" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 fill-current"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.51 5.51 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zM18 6.25a1.25 1.25 0 1 1-1.25 1.25A1.25 1.25 0 0 1 18 6.25z"/></svg>
+            </a>
+            <!-- Twitter/X -->
+            <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-zinc-800 hover:bg-zinc-700 transition" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 fill-current"><path d="M20.9 7.5c.01.15.01.3.01.46 0 4.7-3.57 10.12-10.12 10.12A10.06 10.06 0 0 1 1 16.9a7.2 7.2 0 0 0 .84.05 7.13 7.13 0 0 0 4.42-1.52 3.56 3.56 0 0 1-3.32-2.47c.22.04.45.06.69.06.33 0 .66-.05.97-.13a3.56 3.56 0 0 1-2.85-3.49v-.05c.48.27 1.04.44 1.63.46a3.56 3.56 0 0 1-1.1-4.75A10.1 10.1 0 0 0 9.1 7.2 3.56 3.56 0 0 1 15.2 4a7.15 7.15 0 0 0 2.26-.86 3.57 3.57 0 0 1-1.56 1.96 7.12 7.12 0 0 0 2.05-.56 7.52 7.52 0 0 1-1.05 1z"/></svg>
+            </a>
+            <!-- Facebook -->
+            <a href="#" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-zinc-800 hover:bg-zinc-700 transition" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 fill-current"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.25-1.5 1.55-1.5H17V5.1c-.27-.04-1.2-.12-2.3-.12-2.27 0-3.82 1.38-3.82 3.92V11H9v3h1.88v8h2.62z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+
+  <script src="index.js"></script>
+</body>
+
+</html>
